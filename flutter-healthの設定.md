@@ -1,3 +1,11 @@
+# 最初に
+[healthの公式サイト](https://pub.dev/packages/health) にSetUp方法が書かれているが、書き方がかなりざっくり(XCodeの設定について文字のみで軽く触れているのみ)なため、これの通りに設定したと思ってもビルドが通らない！！ということになる。
+検索サイトで出てくるチュートリアル的な記事なども駆使して設定する必要があるが、実はこのhealth、破壊的変更が過去に入っており、記事を見つけたと思ってもこの変更の前のバージョンの時代に書かれてた記事ということも多々あり、正直、今はどういう流れで設定すれば使えるのかよくわからない状態になっている。
+
+個人的にそこそこ参考にしたサイト
+- https://zenn.dev/joo_hashi/articles/3a443923c7c172
+- https://kazulog.fun/dev/mia-apple-healthkit-api-flutter/
+
 # iOS
 
 ## 1. Info.plistにentriesを追加
