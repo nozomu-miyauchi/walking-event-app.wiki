@@ -1,3 +1,7 @@
+## Flutter環境構築
+VS Code
+https://zenn.dev/lisras/articles/9f4fe12f920e59
+
 ## 開発状況について
 基本的にはIssueを使って管理している 
 
