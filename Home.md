@@ -13,6 +13,6 @@ https://github.com/nozomu-miyauchi/walking-event-app/issues?q=is%3Aissue
 
 特に画面レイアウトはとりあえず考えてみたレベル
 
-<img width="984" alt="スクリーンショット 2025-06-11 17 05 02" src="https://github.com/user-attachments/assets/b4a69e80-828c-4226-89a8-3bc9d9cdab30" />
+<img width="1164" alt="スクリーンショット 2025-06-27 17 00 37" src="https://github.com/user-attachments/assets/ad4565db-c60b-48a8-ad4c-7295b423b023" />
 
 
